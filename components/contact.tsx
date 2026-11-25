@@ -184,7 +184,7 @@ export function Contact({ t }: { t: number }) {
           <AuroraMark t={t} size={18} />
           <span>SISU Ventures · {new Date().getFullYear()}</span>
         </div>
-        <div style={{ display: "flex", gap: isMobile ? 16 : 24, fontSize: 12 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: isMobile ? 16 : 24, fontSize: 12 }}>
           <a href="mailto:john@sisuventures.co" style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
             Email
           </a>
@@ -193,6 +193,12 @@ export function Contact({ t }: { t: number }) {
           </a>
           <a href="#portfolio" onClick={onJump("portfolio")} style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
             Portfolio
+          </a>
+          <a href="/privacy" style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
+            Privacy
+          </a>
+          <a href="/terms" style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
+            Terms
           </a>
         </div>
       </footer>

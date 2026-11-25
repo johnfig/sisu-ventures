@@ -8,5 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
+    { url: "https://sisuventures.co/privacy", lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
+    { url: "https://sisuventures.co/terms", lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
   ];
 }
