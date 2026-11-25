@@ -7,7 +7,11 @@ export function LegalPage({
   title,
   intro,
   children,
+  eyebrow = "Legal",
+  showDates = true,
 }: {
+  eyebrow?: string;
+  showDates?: boolean;
   title: string;
   intro: React.ReactNode;
   children: React.ReactNode;
@@ -20,17 +24,22 @@ export function LegalPage({
           SISU Ventures
         </Link>
         <nav className="legal-nav">
+          <Link href="/sms">Text updates</Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
         </nav>
       </header>
 
       <main className="legal">
-        <p className="legal-eyebrow">Legal</p>
+        <p className="legal-eyebrow">{eyebrow}</p>
         <h1>{title}</h1>
-        <p className="legal-meta">
-          Effective date: {LEGAL_EFFECTIVE_DATE} · Last updated: {LEGAL_EFFECTIVE_DATE}
-        </p>
+        {showDates ? (
+          <p className="legal-meta">
+            Effective date: {LEGAL_EFFECTIVE_DATE} · Last updated: {LEGAL_EFFECTIVE_DATE}
+          </p>
+        ) : (
+          <div style={{ height: 24 }} />
+        )}
         <div className="legal-intro">{intro}</div>
         {children}
       </main>
@@ -41,6 +50,7 @@ export function LegalPage({
           <Link href="/">Home</Link>
           <Link href="/privacy">Privacy Policy</Link>
           <Link href="/terms">Terms &amp; Conditions</Link>
+          <Link href="/sms">Text updates</Link>
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </span>
       </footer>

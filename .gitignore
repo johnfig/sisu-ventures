@@ -40,3 +40,4 @@ next-env.d.ts
 
 # claude code workspace (session-local config)
 .claude/
+.env*

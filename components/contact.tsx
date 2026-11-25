@@ -194,6 +194,9 @@ export function Contact({ t }: { t: number }) {
           <a href="#portfolio" onClick={onJump("portfolio")} style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
             Portfolio
           </a>
+          <a href="/sms" style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
+            Text updates
+          </a>
           <a href="/privacy" style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
             Privacy
           </a>

@@ -40,8 +40,8 @@ export default function TermsPage() {
         <p>
           You agree to receive text messages from SISU Ventures when you provide your mobile number
           to us and give consent &mdash; for example, by texting us first, by telling a member of our
-          team by phone, email, or in person that we may text you, or by checking a consent box on a
-          form. Consent to receive text messages is not a condition of any purchase, sale, or
+          team by phone, email, or in person that we may text you, or by submitting the opt-in form at{" "}
+          <Link href="/sms">sisuventures.co/sms</Link> and checking the consent box. Consent to receive text messages is not a condition of any purchase, sale, or
           service.
         </p>
 

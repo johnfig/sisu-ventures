@@ -56,7 +56,10 @@ export default function PrivacyPage() {
       <section>
         <h2>2. How we collect information</h2>
         <ul>
-          <li>Directly from you, when you call, email, text, or meet with us, or submit a form.</li>
+          <li>
+            Directly from you, when you call, email, text, or meet with us, or submit a form such as
+            our <Link href="/sms">text updates opt-in form</Link>.
+          </li>
           <li>
             From publicly available sources, such as county property records and other public
             records, when we research real estate opportunities.
