@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL, LegalPage } from "@/components/legal-page";
+import { CONTACT_EMAIL, LEGAL_NAME, LEGAL_NAME_ALT, LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — SISU Ventures",
@@ -15,7 +15,8 @@ export default function PrivacyPage() {
       title="Privacy Policy"
       intro={
         <p>
-          This Privacy Policy explains how SISU Ventures and its affiliated companies (together,
+          This Privacy Policy explains how <strong>{LEGAL_NAME}</strong> (also written
+          &ldquo;{LEGAL_NAME_ALT}&rdquo;), doing business as SISU Ventures, and its affiliated companies (together,
           &ldquo;SISU Ventures,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
           collect, use, share, and protect information about you when you visit{" "}
           <Link href="/">sisuventures.co</Link>, communicate with us by phone, email, or SMS/text
@@ -89,8 +90,8 @@ export default function PrivacyPage() {
       <section className="legal-callout">
         <h2>4. SMS / text messaging and mobile information</h2>
         <p>
-          If you provide your mobile phone number and agree to receive text messages from SISU
-          Ventures, we use that number only to send you the messages you agreed to receive, such as
+          If you provide your mobile phone number and agree to receive text messages from {LEGAL_NAME}{" "}
+          (d/b/a SISU Ventures), we use that number only to send you the messages you agreed to receive, such as
           conversational replies, property and transaction updates, appointment scheduling and
           reminders, and customer-care messages. Message frequency varies. Message and data rates
           may apply. Reply <strong>STOP</strong> at any time to opt out, or <strong>HELP</strong>{" "}
@@ -214,7 +215,7 @@ export default function PrivacyPage() {
       <section>
         <h2>12. Contact us</h2>
         <p>
-          SISU Ventures
+          {LEGAL_NAME}, doing business as SISU Ventures
           <br />
           Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
           <br />

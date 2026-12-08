@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL, LegalPage } from "@/components/legal-page";
+import { CONTACT_EMAIL, LEGAL_NAME, LEGAL_NAME_ALT, LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions — SISU Ventures",
   description:
-    "Terms & Conditions for the SISU Ventures website and SMS/text messaging program, including opt-in, opt-out (STOP), help (HELP), and message frequency.",
+    "Terms & Conditions for SISU RE FUND I LLC (d/b/a SISU Ventures) — website and SMS/text messaging program, including opt-in, opt-out (STOP), help (HELP), and message frequency.",
   alternates: { canonical: "/terms" },
 };
 
@@ -17,7 +17,8 @@ export default function TermsPage() {
         <p>
           These Terms &amp; Conditions (&ldquo;Terms&rdquo;) govern your use of{" "}
           <Link href="/">sisuventures.co</Link> and your participation in text messaging
-          communications from SISU Ventures and its affiliated companies (together, &ldquo;SISU
+          communications from <strong>{LEGAL_NAME}</strong> (also written
+          &ldquo;{LEGAL_NAME_ALT}&rdquo;), doing business as SISU Ventures, and its affiliated companies (together, &ldquo;SISU
           Ventures,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). By using our
           website or agreeing to receive text messages from us, you agree to these Terms and to our{" "}
           <Link href="/privacy">Privacy Policy</Link>.
@@ -29,7 +30,8 @@ export default function TermsPage() {
 
         <h3>Program description</h3>
         <p>
-          <strong>SISU Ventures Messaging.</strong> SISU Ventures sends text messages to people who
+          <strong>{LEGAL_NAME} (d/b/a SISU Ventures) Messaging.</strong> {LEGAL_NAME}, doing business as
+          SISU Ventures, sends text messages to people who
           have agreed to receive them, including property owners, buyers, sellers, residents,
           tenants, and business contacts. Messages include conversational replies to your
           inquiries, information about properties or offers you have discussed with us, appointment
@@ -38,7 +40,7 @@ export default function TermsPage() {
 
         <h3>How you opt in</h3>
         <p>
-          You agree to receive text messages from SISU Ventures when you provide your mobile number
+          You agree to receive text messages from {LEGAL_NAME} (d/b/a SISU Ventures) when you provide your mobile number
           to us and give consent &mdash; for example, by texting us first, by telling a member of our
           team by phone, email, or in person that we may text you, or by submitting the opt-in form at{" "}
           <Link href="/sms">sisuventures.co/sms</Link> and checking the consent box. Consent to receive text messages is not a condition of any purchase, sale, or
@@ -158,7 +160,7 @@ export default function TermsPage() {
       <section>
         <h2>9. Contact us</h2>
         <p>
-          SISU Ventures
+          {LEGAL_NAME}, doing business as SISU Ventures
           <br />
           Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
           <br />

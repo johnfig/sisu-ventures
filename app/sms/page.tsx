@@ -5,7 +5,7 @@ import { SmsOptInForm } from "@/components/sms-optin-form";
 
 export const metadata: Metadata = {
   title: "Text Updates — SISU Ventures",
-  description: "Sign up to receive text messages from SISU Ventures about your property, offers, appointments, and transactions.",
+  description: "Sign up to receive text messages from SISU RE FUND I LLC (d/b/a SISU Ventures) about your property, offers, appointments, and transactions.",
   alternates: { canonical: "/sms" },
 };
 
@@ -17,7 +17,8 @@ export default function SmsPage() {
       showDates={false}
       intro={
         <p>
-          Prefer to talk by text? Enter your details below to receive text messages from SISU Ventures
+          Prefer to talk by text? Enter your details below to receive text messages from SISU RE FUND I LLC
+          (d/b/a SISU Ventures)
           about your property, offers, appointment reminders, and transaction updates. Message
           frequency varies. Message and data rates may apply. Reply STOP to opt out at any time. See
           our <Link href="/privacy">Privacy Policy</Link> and{" "}
