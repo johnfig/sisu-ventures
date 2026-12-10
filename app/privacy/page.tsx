@@ -1,6 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL, LEGAL_NAME, LEGAL_NAME_ALT, LegalPage } from "@/components/legal-page";
+import { LegalPage } from "@/components/legal-page";
+import {
+  ADDRESS_CITY,
+  ADDRESS_STREET,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
+  LEGAL_NAME,
+  LEGAL_NAME_ALT,
+} from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — SISU Ventures",
@@ -216,6 +225,12 @@ export default function PrivacyPage() {
         <h2>12. Contact us</h2>
         <p>
           {LEGAL_NAME}, doing business as SISU Ventures
+          <br />
+          {ADDRESS_STREET}
+          <br />
+          {ADDRESS_CITY}
+          <br />
+          Phone: <a href={CONTACT_PHONE_HREF}>{CONTACT_PHONE}</a>
           <br />
           Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
           <br />

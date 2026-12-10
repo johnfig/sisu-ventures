@@ -1,4 +1,5 @@
 "use client";
+import { ADDRESS, CONTACT_PHONE, CONTACT_PHONE_HREF, LEGAL_NAME } from "@/lib/company";
 import { useRef } from "react";
 import { aurora } from "@/lib/tokens";
 import { useInView } from "@/hooks/use-in-view";
@@ -142,6 +143,20 @@ export function Contact({ t }: { t: number }) {
               <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>john@sisuventures.co</span>
               <span aria-hidden>→</span>
             </a>
+            <a
+              href={CONTACT_PHONE_HREF}
+              style={{
+                border: "1px solid rgba(245,239,255,0.3)",
+                color: aurora.bone,
+                padding: isMobile ? "14px 22px" : "16px 28px",
+                borderRadius: 999,
+                fontWeight: 600,
+                fontSize: isMobile ? 14 : 15.5,
+                textDecoration: "none",
+              }}
+            >
+              {CONTACT_PHONE}
+            </a>
           </div>
         </Fade>
 
@@ -161,7 +176,7 @@ export function Contact({ t }: { t: number }) {
           >
             <span>Real Estate · Equities · Operating Companies</span>
             {!isMobile && <span style={{ opacity: 0.4 }} aria-hidden>·</span>}
-            <span>Midwest, US</span>
+            <span>{ADDRESS}</span>
           </div>
         </Fade>
       </div>
@@ -182,9 +197,14 @@ export function Contact({ t }: { t: number }) {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <AuroraMark t={t} size={18} />
-          <span>SISU Ventures · {new Date().getFullYear()}</span>
+          <span>
+            {LEGAL_NAME} d/b/a SISU Ventures · {ADDRESS} · {new Date().getFullYear()}
+          </span>
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: isMobile ? 16 : 24, fontSize: 12 }}>
+          <a href={CONTACT_PHONE_HREF} style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
+            {CONTACT_PHONE}
+          </a>
           <a href="mailto:john@sisuventures.co" style={{ color: "rgba(245,239,255,0.55)", textDecoration: "none" }}>
             Email
           </a>

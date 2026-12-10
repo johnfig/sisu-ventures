@@ -1,11 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL, LEGAL_NAME, LEGAL_NAME_ALT, LegalPage } from "@/components/legal-page";
+import { LegalPage } from "@/components/legal-page";
+import {
+  ADDRESS_CITY,
+  ADDRESS_STREET,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
+  LEGAL_NAME,
+  LEGAL_NAME_ALT,
+} from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions — SISU Ventures",
   description:
-    "Terms & Conditions for SISU RE FUND I LLC (d/b/a SISU Ventures) — website and SMS/text messaging program, including opt-in, opt-out (STOP), help (HELP), and message frequency.",
+    "Terms & Conditions for SISU RE FUND 1 LLC (d/b/a SISU Ventures) — website and SMS/text messaging program, including opt-in, opt-out (STOP), help (HELP), and message frequency.",
   alternates: { canonical: "/terms" },
 };
 
@@ -66,7 +75,8 @@ export default function TermsPage() {
 
         <h3>How to get help</h3>
         <p>
-          Reply <strong>HELP</strong> to any message for assistance, or contact us at{" "}
+          Reply <strong>HELP</strong> to any message for assistance, call us at{" "}
+          <a href={CONTACT_PHONE_HREF}>{CONTACT_PHONE}</a>, or email{" "}
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
         </p>
 
@@ -161,6 +171,12 @@ export default function TermsPage() {
         <h2>9. Contact us</h2>
         <p>
           {LEGAL_NAME}, doing business as SISU Ventures
+          <br />
+          {ADDRESS_STREET}
+          <br />
+          {ADDRESS_CITY}
+          <br />
+          Phone: <a href={CONTACT_PHONE_HREF}>{CONTACT_PHONE}</a>
           <br />
           Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
           <br />
