@@ -166,7 +166,7 @@ Row layout: `60px 1.1fr 1.4fr 200px 60px` grid. On hover, the row's horizontal p
 
 **Bottom: Exits** (2 cards, side-by-side, divider rule with eyebrow above)
 
-- **SISU Extracts** (Exit · 2021 / $1B IPO) — Scaled to $100M+ ARR, 3,000% growth over three years, 150+ employees. Exited via the largest cannabis SPAC in Canadian history — a $1B transaction.
+- **SISU Extracts** (Exit · 2021 / $1B IPO) — Scaled to $100M+ ARR, 3,000% growth over three years, 150+ employees. Exited via the largest manufacturing SPAC in Canadian history — a $1B transaction.
 - **Plaito** (Exit · Walked / AI Edtech) — AI-powered tutor unlocking human potential through personalized learning. 1.2M+ downloads, 200K+ weekly active users. Walked from a multi-billion-dollar acquisition that wasn't the right fit.
 
 Cards lift 4px on hover; corner accent glow strengthens.
@@ -185,7 +185,7 @@ Two-column glass panel (360px portrait + flexible bio).
 **Bio block:**
 - Eyebrow: gold, "Founder & Managing Partner"
 - Name: "John Figueiredo" — clamp(40, 4.4vw, 64) / weight 500
-- Body (~5 lines): "John has an entrepreneurial background in finance and technology. He founded and scaled SISU to 100+ employees and a $100M+ revenue run rate before its acquisition in 2021 in the largest cannabis SPAC transaction in Canada. Previously, he led a global team at Teespring, driving a new revenue channel from $0 to $60M in 9 months. Today he focuses on real estate investing, building a portfolio of single- and multi-family properties in the Midwest."
+- Body (~5 lines): "John has an entrepreneurial background in finance and technology. He founded and scaled SISU to 100+ employees and a $100M+ revenue run rate before its acquisition in 2021 in the largest manufacturing SPAC transaction in Canada. Previously, he led a global team at Teespring, driving a new revenue channel from $0 to $60M in 9 months. Today he focuses on real estate investing, building a portfolio of single- and multi-family properties in the Midwest."
 - Three credential chips (`Built / Scaled / Today`):
   - Built — SISU → $1B exit
   - Scaled — Teespring · $0 → $60M
