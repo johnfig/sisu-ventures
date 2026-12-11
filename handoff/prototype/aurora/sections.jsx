@@ -155,7 +155,7 @@ const Portfolio = ({ t }) => {
 
   const exits = [
     { n: "SISU Extracts",
-      s: "Scaled to $100M+ annual revenue, 3,000% growth over three years, 150+ employees. Exited via the largest cannabis SPAC in Canadian history — a $1B transaction.",
+      s: "Scaled to $100M+ annual revenue, 3,000% growth over three years, 150+ employees. Exited via the largest manufacturing SPAC in Canadian history — a $1B transaction.",
       r: "Exit · 2021", c: AURORA.a3, geo: "$1B IPO" },
     { n: "Plaito",
       s: "AI-powered tutor unlocking human potential through personalized learning. 1.2M+ downloads, 200K+ weekly active users. Walked from a multi-billion-dollar acquisition that wasn't the right fit.",
@@ -303,7 +303,7 @@ const Founder = ({ t }) => {
               John has an entrepreneurial background in finance and technology. He founded
               and scaled <span style={{ color: AURORA.bone, fontWeight: 500 }}>SISU</span> to 100+ employees
               and a $100M+ revenue run rate before its acquisition in 2021 in the largest
-              cannabis SPAC transaction in Canada. Previously, he led a global team at <span style={{ color: AURORA.bone, fontWeight: 500 }}>Teespring</span>,
+              manufacturing SPAC transaction in Canada. Previously, he led a global team at <span style={{ color: AURORA.bone, fontWeight: 500 }}>Teespring</span>,
               driving a new revenue channel from $0 to $60M in 9 months. Today he focuses
               on real estate investing, building a portfolio of single- and multi-family
               properties in the Midwest.

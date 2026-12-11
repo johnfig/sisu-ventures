@@ -182,7 +182,7 @@ export function Founder({ t }: { t: number }) {
               John has an entrepreneurial background in finance and technology. He founded
               and scaled <span style={{ color: aurora.bone, fontWeight: 500 }}>SISU</span> to 100+ employees
               and a $100M+ revenue run rate before its acquisition in 2021 in the largest
-              cannabis SPAC transaction in Canada. Previously, he led a global team at{" "}
+              manufacturing SPAC transaction in Canada. Previously, he led a global team at{" "}
               <span style={{ color: aurora.bone, fontWeight: 500 }}>Teespring</span>,
               driving a new revenue channel from $0 to $60M in 9 months. Today he focuses
               on real estate investing, building a portfolio of single- and multi-family

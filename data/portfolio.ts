@@ -42,7 +42,7 @@ export const current: PortfolioItem[] = [
 export const exits: PortfolioItem[] = [
   {
     n: "SISU Extracts",
-    s: "Scaled to $100M+ annual revenue, 3,000% growth over three years, 150+ employees. Exited via the largest cannabis SPAC in Canadian history — a $1B transaction.",
+    s: "Scaled to $100M+ annual revenue, 3,000% growth over three years, 150+ employees. Exited via the largest manufacturing SPAC in Canadian history — a $1B transaction.",
     r: "Exit · 2021",
     c: aurora.a3,
     geo: "$1B IPO",
