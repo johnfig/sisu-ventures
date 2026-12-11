@@ -166,7 +166,7 @@ Row layout: `60px 1.1fr 1.4fr 200px 60px` grid. On hover, the row's horizontal p
 
 **Bottom: Exits** (2 cards, side-by-side, divider rule with eyebrow above)
 
-- **SISU Extracts** (Exit · 2021 / $1B IPO) — Scaled to $100M+ ARR, 3,000% growth over three years, 150+ employees. Exited via the largest manufacturing SPAC in Canadian history — a $1B transaction.
+- **SISU** (Exit · 2021 / $1B IPO) — Scaled to $100M+ ARR, 3,000% growth over three years, 150+ employees. Exited via the largest manufacturing SPAC in Canadian history — a $1B transaction.
 - **Plaito** (Exit · Walked / AI Edtech) — AI-powered tutor unlocking human potential through personalized learning. 1.2M+ downloads, 200K+ weekly active users. Walked from a multi-billion-dollar acquisition that wasn't the right fit.
 
 Cards lift 4px on hover; corner accent glow strengthens.
